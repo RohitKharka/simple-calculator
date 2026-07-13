@@ -1,3 +1,4 @@
+#simple-calculator
 num1=float(input("enter the first number:"))
 operator=input("enter the operator,+,-,*,%,/,//:")
 num2=float(input("enter the second number:"))
